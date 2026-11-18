@@ -1,0 +1,42 @@
+<evaluation>
+  <qa_pair>
+    <question>How many tutorials are in each topic of the learning index?</question>
+    <answer>40 Orca and 40 Roblox</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>Which tool lists the names of all available deep research notes?</question>
+    <answer>list_deep_research</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>Find the beginner Roblox tutorial that teaches Luau variables, functions, conditionals, loops and tables.</question>
+    <answer>Coding fundamentals</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>Which tutorial URL teaches Moon Animator camera work with the 180-degree rule?</question>
+    <answer>https://www.youtube.com/watch?v=DhaANSPr0bg</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>What are the first three steps of the Orca express learning path?</question>
+    <answer>1, 3 and 6</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>Which cheat sheet tool would you call to read the Roblox sharp edges SE-1 to SE-12?</question>
+    <answer>get_cheatsheet with topic roblox</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>Find the advanced Orca resource about running agents on remote SSH hosts.</question>
+    <answer>SSH worktrees</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>Which tutorial covers ProfileStore session locking from the Roblox advanced list?</question>
+    <answer>ProfileStore - Save your player data easy</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>What is the only documented tool that returns a truncated cheat sheet?</question>
+    <answer>get_cheatsheet</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>Which resource in the index teaches cross-server matchmaking with MemoryStoreService and MessagingService?</question>
+    <answer>How to make a cross-server matchmaking system | Full Tutorial</answer>
+  </qa_pair>
+</evaluation>

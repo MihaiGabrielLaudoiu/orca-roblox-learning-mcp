@@ -1,0 +1,6 @@
+[project]
+name = "orca-roblox-learning-mcp"
+version = "0.1.0"
+description = "MCP server exposing the Orca and Roblox Studio learning index, cheat sheets and deep research notes"
+requires-python = ">=3.11"
+dependencies = ["fastmcp>=2.0"]
